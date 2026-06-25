@@ -1,0 +1,240 @@
+/* --- RESET DASAR --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fcfbf7; /* Warna latar krem terang */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Pembungkus utama agar konten tidak terlalu melebar di layar besar */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- WARNA TEKS --- */
+.text-orange { color: #f59e0b; font-weight: bold; font-size: 24px; }
+.text-yellow { color: #fbbf24; font-weight: bold; font-size: 24px; }
+
+/* --- HEADER --- */
+.header {
+    background-color: #fff;
+    padding: 15px 0;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.header-content {
+    display: flex; /* Membuat elemen berjajar ke samping */
+    justify-content: space-between; /* Mendorong logo ke kiri, menu ke kanan */
+    align-items: center; /* Memastikan posisinya sejajar di tengah secara vertikal */
+}
+
+.header-menu {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Jarak antara teks "Kategori" dan foto profil */
+}
+
+.profile-pic {
+    width: 40px;       /* Mengatur lebar jadi 40 piksel */
+    height: 40px;      /* Mengatur tinggi jadi 40 piksel */
+    object-fit: cover; /* Memotong gambar agar tetap proporsional di dalam kotak 40x40 */
+    border-radius: 50%; /* Membuat gambar menjadi lingkaran sempurna */
+    display: block;
+}
+
+/* --- HERO SECTION (Banner) --- */
+.hero {
+    position: relative; 
+    background-image: url(headerFooter/Header1.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #efefef;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- TOMBOL --- */
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-green { background-color: #22c55e; color: white; }
+.btn-orange { background-color: #f59e0b; color: white; }
+
+/* --- COURSES SECTION --- */
+.courses {
+    padding: 60px 20px;
+}
+
+.courses-header {
+    margin-bottom: 30px;
+}
+
+/* Tabs Kategori */
+.tabs {
+    display: flex;
+    list-style: none; /* Menghilangkan titik (bullet) pada list */
+    gap: 20px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    overflow-x: auto; /* Memungkinkan di-scroll menyamping di HP */
+}
+
+.tabs li { cursor: pointer; color: #666; }
+.tabs li.active { color: #f59e0b; font-weight: bold; border-bottom: 2px solid #f59e0b; }
+
+/* GRID KARTU KELAS - Teknik Responsif Modern */
+.course-grid {
+    display: grid;
+    /* Baris ini sangat penting: Ini akan membuat kartu mengisi layar. 
+       Bila layar sempit (HP), jadi 1 kolom (300px). 
+       Bila layar lebar (PC), otomatis membelah jadi 2 atau 3 kolom. */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* Desain Kartu */
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.card-img { width: 100%; height: 180px; object-fit: cover; }
+.card-body { padding: 20px; }
+.card-title { font-size: 18px; margin-bottom: 10px; }
+.card-desc { font-size: 14px; color: #666; margin-bottom: 15px; }
+
+.card-author {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+.author-img { 
+    width: 30px;        /* Mengatur lebar jadi 30 piksel */
+    height: 30px;       /* Mengatur tinggi jadi 30 piksel */
+    object-fit: cover;  /* Memastikan gambar tidak gepeng/distorsi */
+    border-radius: 50%; /* Membuat gambar berbentuk lingkaran */
+    display: block; 
+}
+.card-author h4 { font-size: 14px; }
+.card-author span { font-size: 12px; color: #888; }
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+.price { color: #22c55e; font-weight: bold; font-size: 18px; }
+
+/* --- NEWSLETTER --- */
+.newsletter {
+    position: relative; 
+    background-image: url(headerFooter/footer2.jpg); 
+    background-size: cover;
+    background-position: center;
+    color: rgb(255, 255, 255);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.newsletter-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.newsletter-form {
+    display: flex;
+    margin-top: 20px;
+    background: white;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.newsletter-form input {
+    flex: 1; /* Input teks akan mengambil semua sisa ruang kosong */
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+
+/* --- FOOTER --- */
+.footer {
+    padding: 60px 20px 20px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Jika layar sempit, akan menumpuk ke bawah */
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-brand { max-width: 300px; }
+.footer-brand p { font-size: 14px; color: #666; margin-top: 10px; }
+
+.footer-links {
+    display: flex;
+    gap: 50px;
+}
+
+.link-group h4 { margin-bottom: 15px; }
+.link-group a {
+    display: block;
+    color: #666;
+    text-decoration: none;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #ccc;
+    padding-top: 20px;
+    color: #888;
+    font-size: 14px;
+}
+
+
+/* --- PENGATURAN RESPONSIF UNTUK HP --- */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 24px; }
+    
+    .footer-top { flex-direction: column; } /* Tumpuk footer ke bawah di HP */
+    .footer-links { flex-direction: column; gap: 20px; }
+    
+    .newsletter-form { flex-direction: column; background: transparent;} /* Tumpuk kolom input dan tombol subscribe di HP */
+    .newsletter-form input { margin-bottom: 10px; border-radius: 5px; }
+}
